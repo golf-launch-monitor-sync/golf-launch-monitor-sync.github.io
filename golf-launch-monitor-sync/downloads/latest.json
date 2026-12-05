@@ -1,0 +1,9 @@
+{
+  "format": "glmsync-companion/1",
+  "android": {
+    "runtime": "ba4092b88d566c65853ed820efe4f9ed08f377ef",
+    "version": "0.30.0",
+    "commit": "b6a5d38",
+    "built_at": "2026-12-01T23:06:11.073Z"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "firefox": null,
+  "files": [
+    {
+      "name": "golf-launch-monitor-sync-chrome-edge-0.47.0.zip",
+      "kind": "chrome-edge",
+      "version": "0.47.0",
+      "bytes": 576367,
+      "sha256": "046daf8d082431280897708b11614cb6d3b0c288fb4b9417b7bc7b8ca181249b"
+    },
+    {
+      "name": "golf-launch-monitor-sync-companion.apk",
+      "kind": "apk",
+      "version": null,
+      "bytes": 72032002,
+      "sha256": "91dbfdd22ca2f3ba353cb3d922aa1001f544afae0ca853024b72603d851506d9"
+    },
+    {
+      "name": "latest.json",
+      "kind": "latest",
+      "version": null,
+      "bytes": 210,
+      "sha256": "4cf2ef70404b7e0d16a67e66fa026b7fdad90ae4d724eb58eeb6410ac87a7a3b"
+    }
+  ]
+}
