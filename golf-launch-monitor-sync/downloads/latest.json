@@ -1,0 +1,15 @@
+{
+  "format": "glmsync-companion/1",
+  "android": {
+    "runtime": "dd702495930ca42f9e920256af010e1411cc9a00",
+    "version": "0.31.0",
+    "commit": "fcae79c",
+    "built_at": "2026-12-11T14:41:12.465Z"
+  },
+  "ios": {
+    "runtime": "c024dd4c8f7a9e6e9b211add5b4e00f79a2b4218",
+    "version": "0.31.0",
+    "commit": "fcae79c",
+    "built_at": "2026-12-11T14:29:29.305Z"
+  }
+}

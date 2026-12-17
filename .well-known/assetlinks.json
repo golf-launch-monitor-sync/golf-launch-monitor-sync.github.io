@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "consulting.regsta.glmsync",
+      "sha256_cert_fingerprints": [
+        "D2:73:73:76:0B:8C:D3:5A:15:D4:A3:73:B4:B0:7B:FE:0F:BF:3E:2F:CC:FD:32:6D:06:3E:F6:E0:2D:B7:06:02"
+      ]
+    }
+  }
+]
