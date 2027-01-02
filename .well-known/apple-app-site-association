@@ -1,0 +1,46 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "XG2RHPU95N.consulting.regsta.glmsync"
+        ],
+        "components": [
+          {
+            "/": "/golf-launch-monitor-sync/link/pair",
+            "comment": "Golf Stats Sync: a pair, sync or signin link (spec/deep-links.md)"
+          },
+          {
+            "/": "/golf-launch-monitor-sync/link/pair/",
+            "comment": "Golf Stats Sync: a pair, sync or signin link (spec/deep-links.md)"
+          },
+          {
+            "/": "/golf-launch-monitor-sync/link/sync",
+            "comment": "Golf Stats Sync: a pair, sync or signin link (spec/deep-links.md)"
+          },
+          {
+            "/": "/golf-launch-monitor-sync/link/sync/",
+            "comment": "Golf Stats Sync: a pair, sync or signin link (spec/deep-links.md)"
+          },
+          {
+            "/": "/golf-launch-monitor-sync/link/signin",
+            "comment": "Golf Stats Sync: a pair, sync or signin link (spec/deep-links.md)"
+          },
+          {
+            "/": "/golf-launch-monitor-sync/link/signin/",
+            "comment": "Golf Stats Sync: a pair, sync or signin link (spec/deep-links.md)"
+          }
+        ],
+        "appID": "XG2RHPU95N.consulting.regsta.glmsync",
+        "paths": [
+          "/golf-launch-monitor-sync/link/pair",
+          "/golf-launch-monitor-sync/link/pair/",
+          "/golf-launch-monitor-sync/link/sync",
+          "/golf-launch-monitor-sync/link/sync/",
+          "/golf-launch-monitor-sync/link/signin",
+          "/golf-launch-monitor-sync/link/signin/"
+        ]
+      }
+    ]
+  }
+}
